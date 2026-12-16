@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quillmargin"
+version = "1.0.0"
+description = "Vellum-folio condition field, ink recipe table and collation checklist for a manuscript-conservation workbench."
+readme = "README.md"
+requires-python = ">=3.9"
+keywords = ["cli", "manuscript", "conservation", "vellum", "collation", "ink"]
+dependencies = []
+
+[project.scripts]
+quillmargin = "quillmargin:main"
+
+[tool.setuptools]
+py-modules = ["quillmargin"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

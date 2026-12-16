@@ -1,0 +1,17 @@
+# Local environment and records
+.env
+quillmargin_state.json
+*.state.json
+
+# Python build / cache artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Test and tool caches
+.pytest_cache/
+.coverage
+htmlcov/

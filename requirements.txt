@@ -1,0 +1,5 @@
+# Quillmargin is standard-library only: there are no third-party runtime dependencies.
+#
+# This file exists so `pip install -r requirements.txt` is a valid, offline, no-op step.
+# Everything the tool imports (argparse, hashlib, hmac, json, math, os, re, secrets, sys,
+# pathlib, unittest for the tests) ships with Python 3.9+.
